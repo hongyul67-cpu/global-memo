@@ -617,7 +617,7 @@ function App() {
         {screen === "form" && (
           <div className="pt-6">
             <div className="flex items-center justify-between">
-              <button type="button" onClick={() => setScreen("list")} className="text-sm font-medium" style={{ color: C.steel }}>‹ 목록</button>
+              <button type="button" onClick={() => setScreen("list")} className="text-sm font-medium" style={{ color: C.steel }}>🏠 처음으로</button>
               <div className="text-sm font-semibold">{editingId ? "기록 수정" : "오늘 기록"}</div>
               <div className="w-10" />
             </div>
@@ -767,7 +767,7 @@ function App() {
           <div className="pt-6">
             <div className="no-print">
               <div className="flex items-center justify-between">
-                <button type="button" onClick={() => setScreen("list")} className="text-sm font-medium" style={{ color: C.steel }}>‹ 목록</button>
+                <button type="button" onClick={() => setScreen("list")} className="text-sm font-medium" style={{ color: C.steel }}>🏠 처음으로</button>
                 <div className="text-sm font-semibold">PDF로 저장 (보고서)</div>
                 <div className="w-10" />
               </div>
@@ -838,7 +838,7 @@ function App() {
         {screen === "backup" && (
           <div className="pt-6">
             <div className="flex items-center justify-between">
-              <button type="button" onClick={() => setScreen("list")} className="text-sm font-medium" style={{ color: C.steel }}>‹ 목록</button>
+              <button type="button" onClick={() => setScreen("list")} className="text-sm font-medium" style={{ color: C.steel }}>🏠 처음으로</button>
               <div className="text-sm font-semibold">백업 · 복원</div>
               <div className="w-10" />
             </div>
